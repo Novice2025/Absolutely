@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="main-title">O Guia do "Absolutely" (Atualizado)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a;
+            color: #e2e8f0;
+            background-image: radial-gradient(circle at top, #1e293b, #0f172a);
+        }
+        .container-card {
+            background-color: #1e293b;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+            border-radius: 16px;
+            padding: 2.5rem;
+            border-left: 6px solid #4a90e2;
+            max-width: 50rem;
+            margin: auto;
+            transition: transform 0.3s ease-in-out;
+        }
+        .container-card:hover {
+            transform: translateY(-5px);
+        }
+        .phrase-block {
+            background-color: #2b3a53;
+            border-radius: 12px;
+            padding: 1.5rem;
+            border: 1px solid #475569;
+            transition: all 0.2s ease-in-out;
+        }
+        .phrase-block:hover {
+            transform: scale(1.02);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+        }
+        .copy-btn {
+            background-color: #475569;
+            color: #e2e8f0;
+            padding: 0.25rem 0.5rem;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            float: right;
+            cursor: pointer;
+            transition: background-color 0.2s ease-in-out;
+        }
+        .copy-btn:hover {
+            background-color: #64748b;
+        }
+        #message-box {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #2b3a53;
+            color: #e2e8f0;
+            padding: 1rem 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+            z-index: 1000;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+        }
+        .show {
+            opacity: 1 !important;
+            visibility: visible !important;
+        }
+    </style>
+</head>
+<body class="p-6 md:p-12 lg:p-16">
+
+    <!-- Language Switch Button -->
+    <div class="fixed top-4 right-4 z-50">
+        <button id="language-toggle" class="bg-blue-600 text-white font-bold py-2 px-4 rounded-full shadow-lg hover:bg-blue-700 transition duration-300">
+            EN
+        </button>
+    </div>
+
+    <div class="space-y-12 max-w-5xl mx-auto">
+        
+        <!-- Main title and explanation -->
+        <div class="container-card text-center">
+            <div class="phrase-block">
+                <h1 id="main-header" class="text-3xl font-extrabold text-white mb-4 flex items-center justify-center">
+                    <span class="mr-3">✨</span> <span id="main-title-text">O Guia do "Absolutely" (Atualizado)</span>
+                </h1>
+                <p id="main-text" class="text-lg leading-relaxed text-gray-300">
+                    A palavra **"absolutely"** é uma ferramenta poderosa em inglês, usada para dar ênfase e expressar certeza. Conhecer suas diferentes aplicações pode elevar sua fluência e clareza na comunicação. Vamos explorar seus usos mais comuns em contextos reais.
+                </p>
+            </div>
+        </div>
+
+        <!-- Section 1: To express strong agreement (Sim, com certeza) -->
+        <div class="container-card border-l-green-400">
+            <h2 id="section1-title" class="text-2xl font-bold text-white mb-4 text-center">1. Expressar Concordância Forte</h2>
+            <div id="section1-description" class="text-lg leading-relaxed text-gray-300 mb-8">
+                É a forma mais comum de usar **"absolutely"**. Funciona como uma resposta enfática a uma pergunta, significando "sim, com certeza" ou "totalmente".
+            </div>
+
+            <div class="space-y-6">
+                <div class="phrase-block">
+                    <h3 id="s1-e1-title" class="font-bold text-xl text-emerald-400 mb-2">Exemplo 1</h3>
+                    <p class="text-gray-200 italic mb-2">
+                        <span id="s1-e1-q">- "Are you sure you want to go?"</span>
+                    </p>
+                    <p class="text-gray-200 italic mb-4">
+                        <span id="s1-e1-a">- "**Absolutely!**"</span>
+                    </p>
+                    <p class="text-sm text-gray-400">
+                        <span class="font-bold text-sky-400" id="s1-e1-meaning-title">Significado:</span> <span id="s1-e1-meaning">"Você tem certeza que quer ir?" / "**Com certeza!**"</span>
+                    </p>
+                </div>
+                
+                <div class="phrase-block">
+                    <h3 id="s1-e6-title" class="font-bold text-xl text-emerald-400 mb-2">Exemplo 2</h3>
+                    <p class="text-gray-200 italic mb-2">
+                        <span id="s1-e6-q">- "Are you sure about this?"</span>
+                    </p>
+                    <p class="text-gray-200 italic mb-4">
+                        <span id="s1-e6-a">- "**Positive!**"</span>
+                    </p>
+                    <p class="text-sm text-gray-400">
+                        <span class="font-bold text-sky-400" id="s1-e6-meaning-title">Significado:</span> <span id="s1-e6-meaning">"Você tem certeza disso?" / "**Positivo!**"</span>
+                    </p>
+                </div>
+
+                <div class="phrase-block">
+                    <h3 id="s1-e7-title" class="font-bold text-xl text-emerald-400 mb-2">Exemplo 3</h3>
+                    <p class="text-gray-200 italic mb-2">
+                        <span id="s1-e7-q">- "Can you help me?"</span>
+                    </p>
+                    <p class="text-200 italic mb-4">
+                        <span id="s1-e7-a">- "**Of course!**"</span>
+                    </p>
+                    <p class="text-sm text-gray-400">
+                        <span class="font-bold text-sky-400" id="s1-e7-meaning-title">Significado:</span> <span id="s1-e7-meaning">"Você pode me ajudar?" / "**Claro!**"</span>
+                    </p>
+                </div>
+
+                <div class="phrase-block">
+                    <h3 id="s1-e2-title" class="font-bold text-xl text-emerald-400 mb-2">Exemplo 4</h3>
+                    <p class="text-gray-200 italic mb-4">
+                        <button class="copy-btn" onclick="copyToClipboard('You\'re absolutely right.')" id="s1-e2-copy">Copiar</button>
+                        <span id="s1-e2-text">"You're **absolutely** right."</span>
+                    </p>
+                    <p class="text-sm text-gray-400">
+                        <span class="font-bold text-sky-400" id="s1-e2-meaning-title">Significado:</span> <span id="s1-e2-meaning">"Você está **absolutamente** certo."</span>
+                    </p>
+                </div>
+                
+                <div class="phrase-block">
+                    <h3 id="s1-e3-title" class="font-bold text-xl text-emerald-400 mb-2">Exemplo 5</h3>
+                    <p class="text-gray-200 italic mb-2">
+                        <span id="s1-e3-q">- "Do you agree with her?"</span>
+                    </p>
+                    <p class="text-gray-200 italic mb-4">
+                        <span id="s1-e3-a">- "**Absolutely, she's right."**</span>
+                    </p>
+                    <p class="text-sm text-gray-400">
+                        <span class="font-bold text-sky-400" id="s1-e3-meaning-title">Significado:</span> <span id="s1-e3-meaning">"Você concorda com ela?" / "**Com certeza, ela está certa.**"</span>
+                    </p>
+                </div>
+
+                <div class="phrase-block">
+                    <h3 id="s1-e4-title" class="font-bold text-xl text-emerald-400 mb-2">Exemplo 6</h3>
+                    <p class="text-gray-200 italic mb-2">
+                        <span id="s1-e4-q">- "This pizza is delicious!"</span>
+                    </p>
+                    <p class="text-gray-200 italic mb-4">
+                        <span id="s1-e4-a">- "**Absolutely!**"</span>
+                    </p>
+                    <p class="text-sm text-gray-400">
+                        <span class="font-bold text-sky-400" id="s1-e4-meaning-title">Significado:</span> <span id="s1-e4-meaning">"Essa pizza é deliciosa!" / "**Com certeza!**"</span>
+                    </p>
+                </div>
+
+                <div class="phrase-block">
+                    <h3 id="s1-e5-title" class="font-bold text-xl text-emerald-400 mb-2">Exemplo 7</h3>
+                    <p class="text-gray-200 italic mb-2">
+                        <span id="s1-e5-q">- "Should we start the meeting now?"</span>
+                    </p>
+                    <p class="text-gray-200 italic mb-4">
+                        <span id="s1-e5-a">- "**Absolutely, let's go.**"</span>
+                    </p>
+                    <p class="text-sm text-gray-400">
+                        <span class="font-bold text-sky-400" id="s1-e5-meaning-title">Significado:</span> <span id="s1-e5-meaning">"Devíamos começar a reunião agora?" / "**Com certeza, vamos lá.**"</span>
+                    </p>
+                </div>
+
+                <div class="phrase-block">
+                    <h3 id="s1-e8-title" class="font-bold text-xl text-emerald-400 mb-2">Exemplo 8</h3>
+                    <p class="text-gray-200 italic mb-4">
+                        <button class="copy-btn" onclick="copyToClipboard('Yes — this is absolutely your Next.js project folder.')" id="s1-e8-copy">Copiar</button>
+                        <span id="s1-e8-text">"Yes — this is **absolutely** your Next.js project folder."</span>
+                    </p>
+                    <p class="text-sm text-gray-400">
+                        <span class="font-bold text-sky-400" id="s1-e8-meaning-title">Significado:</span> <span id="s1-e8-meaning">"Sim — esta é **absolutamente** a sua pasta de projeto Next.js."</span>
+                    </p>
+                </div>
+
+            </div>
+        </div>
+        
+        <!-- Section 2: To mean "completely" or "totally" (Totalmente/Completamente) -->
+        <div class="container-card border-l-blue-400">
+            <h2 id="section2-title" class="text-2xl font-bold text-white mb-4 text-center">2. Como um Intensificador</h2>
+            <div id="section2-description" class="text-lg leading-relaxed text-gray-300 mb-8">
+                Neste caso, **"absolutely"** atua como um advérbio que intensifica o significado de adjetivos e verbos, similar a "completamente" ou "totalmente".
+            </div>
+
+            <div class="space-y-6">
+                <div class="phrase-block">
+                    <h3 id="s2-e1-title" class="font-bold text-xl text-sky-400 mb-2">Exemplo 1</h3>
+                    <p class="text-gray-200 italic mb-4">
+                        <button class="copy-btn" onclick="copyToClipboard('It\'s an absolutely amazing movie.')" id="s2-e1-copy">Copiar</button>
+                        <span id="s2-e1-text">"It's an **absolutely** amazing movie."</span>
+                    </p>
+                    <p class="text-sm text-gray-400">
+                        <span class="font-bold text-sky-400" id="s2-e1-meaning-title">Tradução:</span> <span id="s2-e1-meaning">"É um filme **absolutamente** incrível."</span>
+                    </p>
+                </div>
+                
+                <div class="phrase-block">
+                    <h3 id="s2-e2-title" class="font-bold text-xl text-sky-400 mb-2">Exemplo 2</h3>
+                    <p class="text-gray-200 italic mb-4">
+                        <button class="copy-btn" onclick="copyToClipboard('The concert was absolutely fantastic.')" id="s2-e2-copy">Copiar</button>
+                        <span id="s2-e2-text">"The concert was **absolutely** fantastic."</span>
+                    </p>
+                    <p class="text-sm text-gray-400">
+                        <span class="font-bold text-sky-400" id="s2-e2-meaning-title">Tradução:</span> <span id="s2-e2-meaning">"O show foi **completamente** fantástico."</span>
+                    </p>
+                </div>
+
+                <div class="phrase-block">
+                    <h3 id="s2-e3-title" class="font-bold text-xl text-sky-400 mb-2">Exemplo 3</h3>
+                    <p class="text-gray-200 italic mb-4">
+                        <button class="copy-btn" onclick="copyToClipboard('The view from the top was absolutely breathtaking.')" id="s2-e3-copy">Copiar</button>
+                        <span id="s2-e3-text">"The view from the top was **absolutely** breathtaking."</span>
+                    </p>
+                    <p class="text-sm text-gray-400">
+                        <span class="font-bold text-sky-400" id="s2-e3-meaning-title">Tradução:</span> <span id="s2-e3-meaning">"A vista do topo era **absolutamente** deslumbrante."</span>
+                    </p>
+                </div>
+                
+                <div class="phrase-block">
+                    <h3 id="s2-e4-title" class="font-bold text-xl text-sky-400 mb-2">Exemplo 4</h3>
+                    <p class="text-gray-200 italic mb-4">
+                        <button class="copy-btn" onclick="copyToClipboard('She\'s an absolutely brilliant scientist.')" id="s2-e4-copy">Copiar</button>
+                        <span id="s2-e4-text">"She's an **absolutely** brilliant scientist."</span>
+                    </p>
+                    <p class="text-sm text-gray-400">
+                        <span class="font-bold text-sky-400" id="s2-e4-meaning-title">Tradução:</span> <span id="s2-e4-meaning">"Ela é uma cientista **absolutamente** brilhante."</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 3: To express a lack of doubt (Sem dúvida) -->
+        <div class="container-card border-l-purple-400">
+            <h2 id="section3-title" class="text-2xl font-bold text-white mb-4 text-center">3. Para Expressar Ausência de Dúvida</h2>
+            <div id="section3-description" class="text-lg leading-relaxed text-gray-300 mb-8">
+                Quando algo é óbvio ou evidente, você pode usar **"absolutely"** para reforçar que não há espaço para dúvidas.
+            </div>
+            
+            <div class="space-y-6">
+                <div class="phrase-block">
+                    <h3 id="s3-e1-title" class="font-bold text-xl text-purple-400 mb-2">Exemplo 1</h3>
+                    <p class="text-gray-200 italic mb-2">
+                        <span id="s3-e1-q">- "You're tired, aren't you?"</span>
+                    </p>
+                    <p class="text-gray-200 italic mb-4">
+                        <span id="s3-e1-a">- "**Absolutely.**"</span>
+                    </p>
+                    <p class="text-sm text-gray-400">
+                        <span class="font-bold text-sky-400" id="s3-e1-meaning-title">Significado:</span> <span id="s3-e1-meaning">"Você está cansado, não está?" / "**Sem dúvida.**" (É óbvio, não preciso de mais palavras).</span>
+                    </p>
+                </div>
+                
+                <div class="phrase-block">
+                    <h3 id="s3-e2-title" class="font-bold text-xl text-purple-400 mb-2">Exemplo 2</h3>
+                    <p class="text-gray-200 italic mb-4">
+                        <button class="copy-btn" onclick="copyToClipboard('He is absolutely the best candidate for the job.')" id="s3-e2-copy">Copiar</button>
+                        <span id="s3-e2-text">"He is **absolutely** the best candidate for the job."</span>
+                    </p>
+                    <p class="text-sm text-gray-400">
+                        <span class="font-bold text-sky-400" id="s3-e2-meaning-title">Tradução:</span> <span id="s3-e2-meaning">"Ele é **definitivamente** o melhor candidato para a vaga."</span>
+                    </p>
+                </div>
+
+                <div class="phrase-block">
+                    <h3 id="s3-e3-title" class="font-bold text-xl text-purple-400 mb-2">Exemplo 3</h3>
+                    <p class="text-gray-200 italic mb-2">
+                        <span id="s3-e3-q">- "Do you think we can finish this on time?"</span>
+                    </p>
+                    <p class="text-gray-200 italic mb-4">
+                        <span id="s3-e3-a">- "**Absolutely**, no problem."</span>
+                    </p>
+                    <p class="text-sm text-gray-400">
+                        <span class="font-bold text-sky-400" id="s3-e3-meaning-title">Significado:</span> <span id="s3-e3-meaning">"Você acha que conseguimos terminar a tempo?" / "**Com certeza**, sem problemas."</span>
+                    </p>
+                </div>
+
+                <div class="phrase-block">
+                    <h3 id="s3-e4-title" class="font-bold text-xl text-purple-400 mb-2">Exemplo 4</h3>
+                    <p class="text-gray-200 italic mb-2">
+                        <span id="s3-e4-q">- "I'm sure he'll succeed."</span>
+                    </p>
+                    <p class="text-gray-200 italic mb-4">
+                        <span id="s3-e4-a">- "**Absolutely.** He's worked too hard not to."</span>
+                    </p>
+                    <p class="text-sm text-gray-400">
+                        <span class="font-bold text-sky-400" id="s3-e4-meaning-title">Significado:</span> <span id="s3-e4-meaning">"Tenho certeza que ele vai ter sucesso." / "**Com certeza.** Ele trabalhou demais para não conseguir."</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 4: As a negative intensifier (Absolutamente não) -->
+        <div class="container-card border-l-red-400">
+            <h2 id="section4-title" class="text-2xl font-bold text-white mb-4 text-center">4. Como Intensificador Negativo</h2>
+            <div id="section4-description" class="text-lg leading-relaxed text-gray-300 mb-8">
+                Embora menos comum, **"absolutely"** também pode ser usado com palavras negativas como **"not"** para reforçar uma negação.
+            </div>
+            
+            <div class="space-y-6">
+                <div class="phrase-block">
+                    <h3 id="s4-e1-title" class="font-bold text-xl text-rose-400 mb-2">Exemplo 1</h3>
+                    <p class="text-gray-200 italic mb-4">
+                        <button class="copy-btn" onclick="copyToClipboard('I am absolutely not going to that party.')" id="s4-e1-copy">Copiar</button>
+                        <span id="s4-e1-text">"I am **absolutely not** going to that party."</span>
+                    </p>
+                    <p class="text-sm text-gray-400">
+                        <span class="font-bold text-sky-400" id="s4-e1-meaning-title">Tradução:</span> <span id="s4-e1-meaning">"Eu **definitivamente não** vou para essa festa."</span>
+                    </p>
+                </div>
+                
+                <div class="phrase-block">
+                    <h3 id="s4-e2-title" class="font-bold text-xl text-rose-400 mb-2">Exemplo 2</h3>
+                    <p class="text-gray-200 italic mb-4">
+                        <button class="copy-btn" onclick="copyToClipboard('There is absolutely no reason to worry.')" id="s4-e2-copy">Copiar</button>
+                        <span id="s4-e2-text">"There is **absolutely no** reason to worry."</span>
+                    </p>
+                    <p class="text-sm text-gray-400">
+                        <span class="font-bold text-sky-400" id="s4-e2-meaning-title">Tradução:</span> <span id="s4-e2-meaning">"Não há **absolutamente nenhuma** razão para se preocupar."</span>
+                    </p>
+                </div>
+
+                <div class="phrase-block">
+                    <h3 id="s4-e3-title" class="font-bold text-xl text-rose-400 mb-2">Exemplo 3</h3>
+                    <p class="text-gray-200 italic mb-4">
+                        <button class="copy-btn" onclick="copyToClipboard('They have absolutely no idea what they\'re doing.')" id="s4-e3-copy">Copiar</button>
+                        <span id="s4-e3-text">"They have **absolutely no** idea what they're doing."</span>
+                    </p>
+                    <p class="text-sm text-gray-400">
+                        <span class="font-bold text-sky-400" id="s4-e3-meaning-title">Tradução:</span> <span id="s4-e3-meaning">"Eles não têm **absolutamente nenhuma** ideia do que estão fazendo."</span>
+                    </p>
+                </div>
+                
+                <div class="phrase-block">
+                    <h3 id="s4-e4-title" class="font-bold text-xl text-rose-400 mb-2">Exemplo 4</h3>
+                    <p class="text-gray-200 italic mb-2">
+                        <span id="s4-e4-q">- "Is this the right way to the station?"</span>
+                    </p>
+                    <p class="text-gray-200 italic mb-4">
+                        <span id="s4-e4-a">- "**Absolutely not**, you're going the wrong way."</span>
+                    </p>
+                    <p class="text-sm text-gray-400">
+                        <span class="font-bold text-sky-400" id="s4-e4-meaning-title">Significado:</span> <span id="s4-e4-meaning">"Este é o caminho certo para a estação?" / "**Absolutamente não**, você está indo na direção errada."</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- New Section: Final Hint for Brazilians -->
+        <div class="container-card border-l-orange-400">
+            <h2 id="final-hint-title" class="text-2xl font-bold text-white mb-4 text-center">Dica Final para Falantes de Português</h2>
+            <div id="final-hint-description" class="text-lg leading-relaxed text-gray-300 mb-8">
+                Em português, usamos "absolutamente" em contextos mais formais ou para dar um tom dramático, como em "isso é absolutamente inaceitável". Em inglês, **"absolutely"** é muito mais comum e casual. Ele pode ser a resposta perfeita para perguntas simples, funcionando como um "claro!" ou "com certeza!". 
+            </div>
+
+            <div class="space-y-6">
+                <div class="phrase-block">
+                    <h3 id="s5-e1-title" class="font-bold text-xl text-orange-400 mb-2">Exemplo para prática</h3>
+                    <p class="text-gray-200 italic mb-2">
+                        <span id="s5-e1-q">- "Can you meet for coffee tomorrow?"</span>
+                    </p>
+                    <p class="text-gray-200 italic mb-4">
+                        <span id="s5-e1-a">- "**Absolutely.** What time works for you?"</span>
+                    </p>
+                    <p class="text-sm text-gray-400">
+                        <span class="font-bold text-sky-400" id="s5-e1-meaning-title">Tradução direta:</span> <span id="s5-e1-meaning">"Você pode se encontrar para um café amanhã?" / "**Claro.** Que horas você pode?"</span>
+                    </p>
+                </div>
+                <div class="phrase-block">
+                    <h3 id="s5-e2-title" class="font-bold text-xl text-orange-400 mb-2">Tradução cultural</h3>
+                    <p class="text-gray-200 italic mb-4">
+                        <button class="copy-btn" onclick="copyToClipboard('Absolutely, that\'s a great idea!')" id="s5-e2-copy">Copiar</button>
+                        <span id="s5-e2-text">"**Absolutely**, that's a great idea!"</span>
+                    </p>
+                    <p class="text-sm text-gray-400">
+                        <span class="font-bold text-sky-400" id="s5-e2-meaning-title">Equivalente em Português:</span> <span id="s5-e2-meaning">"**Com certeza**, é uma ótima ideia!"</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    
+    <div id="message-box"></div>
+
+    <script>
+        const translations = {
+            pt: {
+                mainTitle: 'O Guia do "Absolutely" (Atualizado)',
+                mainText: 'A palavra **"absolutely"** é uma ferramenta poderosa em inglês, usada para dar ênfase e expressar certeza. Conhecer suas diferentes aplicações pode elevar sua fluência e clareza na comunicação. Vamos explorar seus usos mais comuns em contextos reais.',
+                section1: {
+                    title: '1. Expressar Concordância Forte',
+                    description: 'É a forma mais comum de usar **"absolutely"**. Funciona como uma resposta enfática a uma pergunta, significando "sim, com certeza" ou "totalmente".',
+                    example1: {
+                        title: 'Exemplo 1',
+                        q: '- "Are you sure you want to go?"',
+                        a: '- "**Absolutely!**"',
+                        meaningTitle: 'Significado:',
+                        meaning: '"Você tem certeza que quer ir?" / "**Com certeza!**"'
+                    },
+                    example2: {
+                        title: 'Exemplo 2',
+                        q: '- "Are you sure about this?"',
+                        a: '- "**Positive!**"',
+                        meaningTitle: 'Significado:',
+                        meaning: '"Você tem certeza disso?" / "**Positivo!**"'
+                    },
+                    example3: {
+                        title: 'Exemplo 3',
+                        q: '- "Can you help me?"',
+                        a: '- "**Of course!**"',
+                        meaningTitle: 'Significado:',
+                        meaning: '"Você pode me ajudar?" / "**Claro!**"'
+                    },
+                    example4: {
+                        title: 'Exemplo 4',
+                        text: '"You\'re **absolutely** right."',
+                        copy: 'Copiar',
+                        meaningTitle: 'Significado:',
+                        meaning: '"Você está **absolutamente** certo."'
+                    },
+                    example5: {
+                        title: 'Exemplo 5',
+                        q: '- "Do you agree with her?"',
+                        a: '- "**Absolutely, she\'s right.**"',
+                        meaningTitle: 'Significado:',
+                        meaning: '"Você concorda com ela?" / "**Com certeza, ela está certa.**"'
+                    },
+                    example6: {
+                        title: 'Exemplo 6',
+                        q: '- "This pizza is delicious!"',
+                        a: '- "**Absolutely!**"',
+                        meaningTitle: 'Significado:',
+                        meaning: '"Essa pizza é deliciosa!" / "**Com certeza!**"'
+                    },
+                    example7: {
+                        title: 'Exemplo 7',
+                        q: '- "Should we start the meeting now?"',
+                        a: '- "**Absolutely, let\'s go.**"',
+                        meaningTitle: 'Significado:',
+                        meaning: '"Devíamos começar a reunião agora?" / "**Com certeza, vamos lá.**"'
+                    },
+                    example8: {
+                        title: 'Exemplo 8',
+                        text: '"Yes — this is **absolutely** your Next.js project folder."',
+                        copy: 'Copiar',
+                        meaningTitle: 'Significado:',
+                        meaning: '"Sim — esta é **absolutamente** a sua pasta de projeto Next.js."'
+                    }
+                },
+                section2: {
+                    title: '2. Como um Intensificador',
+                    description: 'Neste caso, **"absolutely"** atua como um advérbio que intensifica o significado de adjetivos e verbos, similar a "completamente" ou "totalmente".',
+                    example1: {
+                        title: 'Exemplo 1',
+                        text: '"It\'s an **absolutely** amazing movie."',
+                        copy: 'Copiar',
+                        meaningTitle: 'Tradução:',
+                        meaning: '"É um filme **absolutamente** incrível."'
+                    },
+                    example2: {
+                        title: 'Exemplo 2',
+                        text: '"The concert was **absolutely** fantastic."',
+                        copy: 'Copiar',
+                        meaningTitle: 'Tradução:',
+                        meaning: '"O show foi **completamente** fantástico."'
+                    },
+                    example3: {
+                        title: 'Exemplo 3',
+                        text: '"The view from the top was **absolutely** breathtaking."',
+                        copy: 'Copiar',
+                        meaningTitle: 'Tradução:',
+                        meaning: '"A vista do topo era **absolutamente** deslumbrante."'
+                    },
+                    example4: {
+                        title: 'Exemplo 4',
+                        text: '"She\'s an **absolutely** brilliant scientist."',
+                        copy: 'Copiar',
+                        meaningTitle: 'Tradução:',
+                        meaning: '"Ela é uma cientista **absolutamente** brilhante."'
+                    }
+                },
+                section3: {
+                    title: '3. Para Expressar Ausência de Dúvida',
+                    description: 'Quando algo é óbvio ou evidente, você pode usar **"absolutely"** para reforçar que não há espaço para dúvidas.',
+                    example1: {
+                        title: 'Exemplo 1',
+                        q: '- "You\'re tired, aren\'t you?"',
+                        a: '- "**Absolutely.**"',
+                        meaningTitle: 'Significado:',
+                        meaning: '"Você está cansado, não está?" / "**Sem dúvida.**" (É óbvio, não preciso de mais palavras).'
+                    },
+                    example2: {
+                        title: 'Exemplo 2',
+                        text: '"He is **absolutely** the best candidate for the job."',
+                        copy: 'Copiar',
+                        meaningTitle: 'Tradução:',
+                        meaning: '"Ele é **definitivamente** o melhor candidato para a vaga."'
+                    },
+                    example3: {
+                        title: 'Exemplo 3',
+                        q: '- "Do you think we can finish this on time?"',
+                        a: '- "**Absolutely**, no problem."',
+                        meaningTitle: 'Significado:',
+                        meaning: '"Você acha que conseguimos terminar a tempo?" / "**Com certeza**, sem problemas."'
+                    },
+                    example4: {
+                        title: 'Exemplo 4',
+                        q: '- "I\'m sure he\'ll succeed."',
+                        a: '- "**Absolutely.** He\'s worked too hard not to."',
+                        meaningTitle: 'Significado:',
+                        meaning: '"Tenho certeza que ele vai ter sucesso." / "**Com certeza.** Ele trabalhou demais para não conseguir."'
+                    }
+                },
+                section4: {
+                    title: '4. Como Intensificador Negativo',
+                    description: 'Embora menos comum, **"absolutely"** também pode ser usado com palavras negativas como **"not"** para reforçar uma negação.',
+                    example1: {
+                        title: 'Exemplo 1',
+                        text: '"I am **absolutely not** going to that party."',
+                        copy: 'Copiar',
+                        meaningTitle: 'Tradução:',
+                        meaning: '"Eu **definitivamente não** vou para essa festa."'
+                    },
+                    example2: {
+                        title: 'Exemplo 2',
+                        text: '"There is **absolutely no** reason to worry."',
+                        copy: 'Copiar',
+                        meaningTitle: 'Tradução:',
+                        meaning: '"Não há **absolutamente nenhuma** razão para se preocupar."'
+                    },
+                    example3: {
+                        title: 'Exemplo 3',
+                        text: '"They have **absolutely no** idea what they\'re doing."',
+                        copy: 'Copiar',
+                        meaningTitle: 'Tradução:',
+                        meaning: '"Eles não têm **absolutamente nenhuma** ideia do que estão fazendo."'
+                    },
+                    example4: {
+                        title: 'Exemplo 4',
+                        q: '- "Is this the right way to the station?"',
+                        a: '- "**Absolutely not**, you\'re going the wrong way."',
+                        meaningTitle: 'Significado:',
+                        meaning: '"Este é o caminho certo para a estação?" / "**Absolutamente não**, você está indo na direção errada."'
+                    }
+                },
+                finalHint: {
+                    title: 'Dica Final para Falantes de Português',
+                    description: 'Em português, usamos "absolutamente" em contextos mais formais ou para dar um tom dramático, como em "isso é absolutamente inaceitável". Em inglês, **"absolutely"** é muito mais comum e casual. Ele pode ser a resposta perfeita para perguntas simples, funcionando como um "claro!" ou "com certeza!". ',
+                    example1: {
+                        title: 'Exemplo para prática',
+                        q: '- "Can you meet for coffee tomorrow?"',
+                        a: '- "**Absolutely.** What time works for you?"',
+                        meaningTitle: 'Tradução direta:',
+                        meaning: '"Você pode se encontrar para um café amanhã?" / "**Claro.** Que horas você pode?"'
+                    },
+                    example2: {
+                        title: 'Tradução cultural',
+                        text: '"**Absolutely**, that\'s a great idea!"',
+                        copy: 'Copiar',
+                        meaningTitle: 'Equivalente em Português:',
+                        meaning: '"**Com certeza**, é uma ótima ideia!"'
+                    }
+                }
+            },
+            en: {
+                mainTitle: 'The "Absolutely" Guide (Updated)',
+                mainText: 'The word **"absolutely"** is a powerful tool in English, used to add emphasis and express certainty. Knowing its different applications can elevate your fluency and clarity in communication. Let\'s explore its most common uses in real-world contexts.',
+                section1: {
+                    title: '1. To Express Strong Agreement',
+                    description: 'This is the most common use of **"absolutely"**. It acts as an emphatic response to a question, meaning "yes, for sure" or "totally."',
+                    example1: {
+                        title: 'Example 1',
+                        q: '- "Are you sure you want to go?"',
+                        a: '- "**Absolutely!**"',
+                        meaningTitle: 'Meaning:',
+                        meaning: '"Are you sure you want to go?" / "**Absolutely!**"'
+                    },
+                    example2: {
+                        title: 'Example 2',
+                        q: '- "Are you sure about this?"',
+                        a: '- "**Positive!**"',
+                        meaningTitle: 'Meaning:',
+                        meaning: '"Are you sure about this?" / "**Positive!**"'
+                    },
+                    example3: {
+                        title: 'Example 3',
+                        q: '- "Can you help me?"',
+                        a: '- "**Of course!**"',
+                        meaningTitle: 'Meaning:',
+                        meaning: '"Can you help me?" / "**Of course!**"'
+                    },
+                    example4: {
+                        title: 'Example 4',
+                        text: '"You\'re **absolutely** right."',
+                        copy: 'Copy',
+                        meaningTitle: 'Meaning:',
+                        meaning: '"You\'re **absolutely** right."'
+                    },
+                    example5: {
+                        title: 'Example 5',
+                        q: '- "Do you agree with her?"',
+                        a: '- "**Absolutely, she\'s right.**"',
+                        meaningTitle: 'Meaning:',
+                        meaning: '"Do you agree with her?" / "**Absolutely, she\'s right.**"'
+                    },
+                    example6: {
+                        title: 'Example 6',
+                        q: '- "This pizza is delicious!"',
+                        a: '- "**Absolutely!**"',
+                        meaningTitle: 'Meaning:',
+                        meaning: '"This pizza is delicious!" / "**Absolutely!**"'
+                    },
+                    example7: {
+                        title: 'Example 7',
+                        q: '- "Should we start the meeting now?"',
+                        a: '- "**Absolutely, let\'s go.**"',
+                        meaningTitle: 'Meaning:',
+                        meaning: '"Should we start the meeting now?" / "**Absolutely, let\'s go.**"'
+                    },
+                    example8: {
+                        title: 'Example 8',
+                        text: '"Yes — this is **absolutely** your Next.js project folder."',
+                        copy: 'Copy',
+                        meaningTitle: 'Meaning:',
+                        meaning: '"Yes — this is **absolutely** your Next.js project folder."'
+                    }
+                },
+                section2: {
+                    title: '2. As an Intensifier',
+                    description: 'In this case, **"absolutely"** acts as an adverb that strengthens the meaning of adjectives and verbs, similar to "completely" or "totally."',
+                    example1: {
+                        title: 'Example 1',
+                        text: '"It\'s an **absolutely** amazing movie."',
+                        copy: 'Copy',
+                        meaningTitle: 'Translation:',
+                        meaning: '"É um filme **absolutamente** incrível."'
+                    },
+                    example2: {
+                        title: 'Example 2',
+                        text: '"The concert was **absolutely** fantastic."',
+                        copy: 'Copy',
+                        meaningTitle: 'Translation:',
+                        meaning: '"O show foi **completamente** fantástico."'
+                    },
+                    example3: {
+                        title: 'Example 3',
+                        text: '"The view from the top was **absolutely** breathtaking."',
+                        copy: 'Copy',
+                        meaningTitle: 'Translation:',
+                        meaning: '"A vista do topo era **absolutamente** deslumbrante."'
+                    },
+                    example4: {
+                        title: 'Example 4',
+                        text: '"She\'s an **absolutely** brilliant scientist."',
+                        copy: 'Copy',
+                        meaningTitle: 'Translation:',
+                        meaning: '"Ela é uma cientista **absolutamente** brilhante."'
+                    }
+                },
+                section3: {
+                    title: '3. To Express a Lack of Doubt',
+                    description: 'When something is obvious or evident, you can use **"absolutely"** to reinforce that there is no room for doubt.',
+                    example1: {
+                        title: 'Example 1',
+                        q: '- "You\'re tired, aren\'t you?"',
+                        a: '- "**Absolutely.**"',
+                        meaningTitle: 'Meaning:',
+                        meaning: '"You\'re tired, aren\'t you?" / "**Without a doubt.**" (It\'s obvious, I don\'t need more words).'
+                    },
+                    example2: {
+                        title: 'Example 2',
+                        text: '"He is **absolutely** the best candidate for the job."',
+                        copy: 'Copy',
+                        meaningTitle: 'Translation:',
+                        meaning: '"Ele é **definitivamente** o melhor candidato para a vaga."'
+                    },
+                    example3: {
+                        title: 'Example 3',
+                        q: '- "Do you think we can finish this on time?"',
+                        a: '- "**Absolutely**, no problem."',
+                        meaningTitle: 'Meaning:',
+                        meaning: '"Do you think we can finish this on time?" / "**Absolutely**, no problem."'
+                    },
+                    example4: {
+                        title: 'Example 4',
+                        q: '- "I\'m sure he\'ll succeed."',
+                        a: '- "**Absolutely.** He\'s worked too hard not to."',
+                        meaningTitle: 'Meaning:',
+                        meaning: '"I\'m sure he\'ll succeed." / "**Absolutely.** He\'s worked too hard not to."'
+                    }
+                },
+                section4: {
+                    title: '4. As a Negative Intensifier',
+                    description: 'Although less common, **"absolutely"** can also be used with negative words like **"not"** to reinforce a negation.',
+                    example1: {
+                        title: 'Example 1',
+                        text: '"I am **absolutely not** going to that party."',
+                        copy: 'Copy',
+                        meaningTitle: 'Translation:',
+                        meaning: '"Eu **definitivamente não** vou para essa festa."'
+                    },
+                    example2: {
+                        title: 'Example 2',
+                        text: '"There is **absolutely no** reason to worry."',
+                        copy: 'Copy',
+                        meaningTitle: 'Translation:',
+                        meaning: '"Não há **absolutamente nenhuma** razão para se preocupar."'
+                    },
+                    example3: {
+                        title: 'Example 3',
+                        text: '"They have **absolutely no** idea what they\'re doing."',
+                        copy: 'Copy',
+                        meaningTitle: 'Translation:',
+                        meaning: '"Eles não têm **absolutamente nenhuma** ideia do que estão fazendo."'
+                    },
+                    example4: {
+                        title: 'Example 4',
+                        q: '- "Is this the right way to the station?"',
+                        a: '- "**Absolutely not**, you\'re going the wrong way."',
+                        meaningTitle: 'Meaning:',
+                        meaning: '"Is this the right way to the station?" / "**Absolutely not**, you\'re going the wrong way."'
+                    }
+                },
+                finalHint: {
+                    title: 'Final Hint for Portuguese Speakers',
+                    description: 'In Portuguese, we use "absolutamente" in more formal contexts or to give a dramatic tone, like in "isso é absolutamente inaceitável". In English, **"absolutely"** is much more common and casual. It can be the perfect response to simple questions, working like a "claro!" or "com certeza!". ',
+                    example1: {
+                        title: 'Example for practice',
+                        q: '- "Can you meet for coffee tomorrow?"',
+                        a: '- "**Absolutely.** What time works for you?"',
+                        meaningTitle: 'Direct translation:',
+                        meaning: '"Você pode se encontrar para um café amanhã?" / "**Claro.** Que horas você pode?"'
+                    },
+                    example2: {
+                        title: 'Cultural translation',
+                        text: '"**Absolutely**, that\'s a great idea!"',
+                        copy: 'Copy',
+                        meaningTitle: 'Portuguese equivalent:',
+                        meaning: '"**Com certeza**, é uma ótima ideia!"'
+                    }
+                }
+            }
+        };
+
+        const messageBox = document.getElementById('message-box');
+        const toggleButton = document.getElementById('language-toggle');
+        let currentLang = 'pt';
+        
+        function updateContent() {
+            const langData = translations[currentLang];
+            
+            document.getElementById('main-title').textContent = langData.mainTitle;
+            document.getElementById('main-title-text').textContent = langData.mainTitle;
+            document.getElementById('main-text').innerHTML = langData.mainText;
+
+            // Section 1
+            document.getElementById('section1-title').textContent = langData.section1.title;
+            document.getElementById('section1-description').textContent = langData.section1.description;
+            document.getElementById('s1-e1-title').textContent = langData.section1.example1.title;
+            document.getElementById('s1-e1-q').textContent = langData.section1.example1.q;
+            document.getElementById('s1-e1-a').innerHTML = langData.section1.example1.a;
+            document.getElementById('s1-e1-meaning-title').textContent = langData.section1.example1.meaningTitle;
+            document.getElementById('s1-e1-meaning').textContent = langData.section1.example1.meaning;
+            document.getElementById('s1-e6-title').textContent = langData.section1.example2.title;
+            document.getElementById('s1-e6-q').textContent = langData.section1.example2.q;
+            document.getElementById('s1-e6-a').innerHTML = langData.section1.example2.a;
+            document.getElementById('s1-e6-meaning-title').textContent = langData.section1.example2.meaningTitle;
+            document.getElementById('s1-e6-meaning').textContent = langData.section1.example2.meaning;
+            document.getElementById('s1-e7-title').textContent = langData.section1.example3.title;
+            document.getElementById('s1-e7-q').textContent = langData.section1.example3.q;
+            document.getElementById('s1-e7-a').innerHTML = langData.section1.example3.a;
+            document.getElementById('s1-e7-meaning-title').textContent = langData.section1.example3.meaningTitle;
+            document.getElementById('s1-e7-meaning').textContent = langData.section1.example3.meaning;
+            document.getElementById('s1-e2-title').textContent = langData.section1.example4.title;
+            document.getElementById('s1-e2-text').innerHTML = langData.section1.example4.text;
+            document.getElementById('s1-e2-copy').textContent = langData.section1.example4.copy;
+            document.getElementById('s1-e2-meaning-title').textContent = langData.section1.example4.meaningTitle;
+            document.getElementById('s1-e2-meaning').textContent = langData.section1.example4.meaning;
+            document.getElementById('s1-e3-title').textContent = langData.section1.example5.title;
+            document.getElementById('s1-e3-q').textContent = langData.section1.example5.q;
+            document.getElementById('s1-e3-a').innerHTML = langData.section1.example5.a;
+            document.getElementById('s1-e3-meaning-title').textContent = langData.section1.example5.meaningTitle;
+            document.getElementById('s1-e3-meaning').textContent = langData.section1.example5.meaning;
+            document.getElementById('s1-e4-title').textContent = langData.section1.example6.title;
+            document.getElementById('s1-e4-q').textContent = langData.section1.example6.q;
+            document.getElementById('s1-e4-a').innerHTML = langData.section1.example6.a;
+            document.getElementById('s1-e4-meaning-title').textContent = langData.section1.example6.meaningTitle;
+            document.getElementById('s1-e4-meaning').textContent = langData.section1.example6.meaning;
+            document.getElementById('s1-e5-title').textContent = langData.section1.example7.title;
+            document.getElementById('s1-e5-q').textContent = langData.section1.example7.q;
+            document.getElementById('s1-e5-a').innerHTML = langData.section1.example7.a;
+            document.getElementById('s1-e5-meaning-title').textContent = langData.section1.example7.meaningTitle;
+            document.getElementById('s1-e5-meaning').textContent = langData.section1.example7.meaning;
+            document.getElementById('s1-e8-title').textContent = langData.section1.example8.title;
+            document.getElementById('s1-e8-text').innerHTML = langData.section1.example8.text;
+            document.getElementById('s1-e8-copy').textContent = langData.section1.example8.copy;
+            document.getElementById('s1-e8-meaning-title').textContent = langData.section1.example8.meaningTitle;
+            document.getElementById('s1-e8-meaning').textContent = langData.section1.example8.meaning;
+
+
+            // Section 2
+            document.getElementById('section2-title').textContent = langData.section2.title;
+            document.getElementById('section2-description').textContent = langData.section2.description;
+            document.getElementById('s2-e1-title').textContent = langData.section2.example1.title;
+            document.getElementById('s2-e1-text').innerHTML = langData.section2.example1.text;
+            document.getElementById('s2-e1-copy').textContent = langData.section2.example1.copy;
+            document.getElementById('s2-e1-meaning-title').textContent = langData.section2.example1.meaningTitle;
+            document.getElementById('s2-e1-meaning').textContent = langData.section2.example1.meaning;
+            document.getElementById('s2-e2-title').textContent = langData.section2.example2.title;
+            document.getElementById('s2-e2-text').innerHTML = langData.section2.example2.text;
+            document.getElementById('s2-e2-copy').textContent = langData.section2.example2.copy;
+            document.getElementById('s2-e2-meaning-title').textContent = langData.section2.example2.meaningTitle;
+            document.getElementById('s2-e2-meaning').textContent = langData.section2.example2.meaning;
+            document.getElementById('s2-e3-title').textContent = langData.section2.example3.title;
+            document.getElementById('s2-e3-text').innerHTML = langData.section2.example3.text;
+            document.getElementById('s2-e3-copy').textContent = langData.section2.example3.copy;
+            document.getElementById('s2-e3-meaning-title').textContent = langData.section2.example3.meaningTitle;
+            document.getElementById('s2-e3-meaning').textContent = langData.section2.example3.meaning;
+            document.getElementById('s2-e4-title').textContent = langData.section2.example4.title;
+            document.getElementById('s2-e4-text').innerHTML = langData.section2.example4.text;
+            document.getElementById('s2-e4-copy').textContent = langData.section2.example4.copy;
+            document.getElementById('s2-e4-meaning-title').textContent = langData.section2.example4.meaningTitle;
+            document.getElementById('s2-e4-meaning').textContent = langData.section2.example4.meaning;
+
+            // Section 3
+            document.getElementById('section3-title').textContent = langData.section3.title;
+            document.getElementById('section3-description').textContent = langData.section3.description;
+            document.getElementById('s3-e1-title').textContent = langData.section3.example1.title;
+            document.getElementById('s3-e1-q').textContent = langData.section3.example1.q;
+            document.getElementById('s3-e1-a').innerHTML = langData.section3.example1.a;
+            document.getElementById('s3-e1-meaning-title').textContent = langData.section3.example1.meaningTitle;
+            document.getElementById('s3-e1-meaning').textContent = langData.section3.example1.meaning;
+            document.getElementById('s3-e2-title').textContent = langData.section3.example2.title;
+            document.getElementById('s3-e2-text').innerHTML = langData.section3.example2.text;
+            document.getElementById('s3-e2-copy').textContent = langData.section3.example2.copy;
+            document.getElementById('s3-e2-meaning-title').textContent = langData.section3.example2.meaningTitle;
+            document.getElementById('s3-e2-meaning').textContent = langData.section3.example2.meaning;
+            document.getElementById('s3-e3-title').textContent = langData.section3.example3.title;
+            document.getElementById('s3-e3-q').textContent = langData.section3.example3.q;
+            document.getElementById('s3-e3-a').innerHTML = langData.section3.example3.a;
+            document.getElementById('s3-e3-meaning-title').textContent = langData.section3.example3.meaningTitle;
+            document.getElementById('s3-e3-meaning').textContent = langData.section3.example3.meaning;
+            document.getElementById('s3-e4-title').textContent = langData.section3.example4.title;
+            document.getElementById('s3-e4-q').textContent = langData.section3.example4.q;
+            document.getElementById('s3-e4-a').innerHTML = langData.section3.example4.a;
+            document.getElementById('s3-e4-meaning-title').textContent = langData.section3.example4.meaningTitle;
+            document.getElementById('s3-e4-meaning').textContent = langData.section3.example4.meaning;
+
+            // Section 4
+            document.getElementById('section4-title').textContent = langData.section4.title;
+            document.getElementById('section4-description').textContent = langData.section4.description;
+            document.getElementById('s4-e1-title').textContent = langData.section4.example1.title;
+            document.getElementById('s4-e1-text').innerHTML = langData.section4.example1.text;
+            document.getElementById('s4-e1-copy').textContent = langData.section4.example1.copy;
+            document.getElementById('s4-e1-meaning-title').textContent = langData.section4.example1.meaningTitle;
+            document.getElementById('s4-e1-meaning').textContent = langData.section4.example1.meaning;
+            document.getElementById('s4-e2-title').textContent = langData.section4.example2.title;
+            document.getElementById('s4-e2-text').innerHTML = langData.section4.example2.text;
+            document.getElementById('s4-e2-copy').textContent = langData.section4.example2.copy;
+            document.getElementById('s4-e2-meaning-title').textContent = langData.section4.example2.meaningTitle;
+            document.getElementById('s4-e2-meaning').textContent = langData.section4.example2.meaning;
+            document.getElementById('s4-e3-title').textContent = langData.section4.example3.title;
+            document.getElementById('s4-e3-text').innerHTML = langData.section4.example3.text;
+            document.getElementById('s4-e3-copy').textContent = langData.section4.example3.copy;
+            document.getElementById('s4-e3-meaning-title').textContent = langData.section4.example3.meaningTitle;
+            document.getElementById('s4-e3-meaning').textContent = langData.section4.example3.meaning;
+            document.getElementById('s4-e4-title').textContent = langData.section4.example4.title;
+            document.getElementById('s4-e4-q').textContent = langData.section4.example4.q;
+            document.getElementById('s4-e4-a').innerHTML = langData.section4.example4.a;
+            document.getElementById('s4-e4-meaning-title').textContent = langData.section4.example4.meaningTitle;
+            document.getElementById('s4-e4-meaning').textContent = langData.section4.example4.meaning;
+
+            // Final Hint Section
+            document.getElementById('final-hint-title').textContent = langData.finalHint.title;
+            document.getElementById('final-hint-description').innerHTML = langData.finalHint.description;
+            document.getElementById('s5-e1-title').textContent = langData.finalHint.example1.title;
+            document.getElementById('s5-e1-q').textContent = langData.finalHint.example1.q;
+            document.getElementById('s5-e1-a').innerHTML = langData.finalHint.example1.a;
+            document.getElementById('s5-e1-meaning-title').textContent = langData.finalHint.example1.meaningTitle;
+            document.getElementById('s5-e1-meaning').textContent = langData.finalHint.example1.meaning;
+            document.getElementById('s5-e2-title').textContent = langData.finalHint.example2.title;
+            document.getElementById('s5-e2-text').innerHTML = langData.finalHint.example2.text;
+            document.getElementById('s5-e2-copy').textContent = langData.finalHint.example2.copy;
+            document.getElementById('s5-e2-meaning-title').textContent = langData.finalHint.example2.meaningTitle;
+            document.getElementById('s5-e2-meaning').textContent = langData.finalHint.example2.meaning;
+        }
+
+        function toggleLanguage() {
+            currentLang = currentLang === 'pt' ? 'en' : 'pt';
+            toggleButton.textContent = currentLang.toUpperCase();
+            updateContent();
+        }
+
+        toggleButton.addEventListener('click', toggleLanguage);
+        updateContent();
+
+        function showMessage(text) {
+            messageBox.textContent = text;
+            messageBox.classList.add('show');
+            setTimeout(() => {
+                messageBox.classList.remove('show');
+            }, 2000);
+        }
+
+        function copyToClipboard(text) {
+            const el = document.createElement('textarea');
+            el.value = text;
+            document.body.appendChild(el);
+            el.select();
+            document.execCommand('copy');
+            document.body.removeChild(el);
+            showMessage('Texto copiado para a área de transferência!');
+        }
+    </script>
+</body>
+</html>
